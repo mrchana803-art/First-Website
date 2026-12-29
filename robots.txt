@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://curious-blancmange-5cef47.netlify.app/sitemap.xml
